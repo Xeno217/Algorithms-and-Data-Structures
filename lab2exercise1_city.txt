@@ -1,0 +1,7 @@
+4
+Tashkent
+Samarkand
+Bukhara
+Nukus
+Tashkent Samarkand 300
+Samarkand Bukhara 270

@@ -1,0 +1,7 @@
+6 
+flour 35
+sugar 40
+eggs 20
+milk 25
+cocoa 48
+jam 10 

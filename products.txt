@@ -1,0 +1,14 @@
+3
+Easter_eggs 6 2
+cocoa 8
+milk 3
+Sacher_cake 22 3
+flour 4
+cocoa 14
+jam 2
+Mimosa_cake 13 5
+eggs 3
+flour 4
+sugar 6
+milk 4
+jam 2
